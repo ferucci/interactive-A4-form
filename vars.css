@@ -1,0 +1,72 @@
+:root {
+  /* CSS переменные для A4 листа при 96 DPI */
+  --a4-width: 210mm;
+  --a4-height: 297mm;
+  --page-padding: 5mm;
+  --content-width: calc(var(--a4-width) - var(--page-padding) * 2);
+
+  --max-letters: 40;
+  /* Максимум 40 ячеек в строке */
+
+  --letter-width: calc((var(--content-width) - (var(--max-letters) * var(--letter-gap))) / var(--max-letters));
+
+  --letter-height: calc(var(--letter-width) * 1.2);
+
+  --letter-gap: 0.2mm;
+  --letter-font-size: 14pt;
+
+  /* Черные квадраты  */
+  --square-size: calc(var(--spacing-medium) * 2.5);
+
+  /* Шрифты */
+  --font-main: 'Calibri', sans-serif;
+  --font-size-main: 16pt;
+  --font-size-title: 12pt;
+  --font-size-label: 9.9pt;
+  --font-size-small: 8pt;
+
+  /* Отступы */
+  --spacing-small: 1.5mm;
+  --spacing-medium: 2mm;
+  --spacing-large: 4mm;
+}
+
+.jcsb {
+  justify-content: space-between;
+}
+
+.l-1 {
+  width: calc(var(--letter-width) - (var(--spacing-medium) * 2) + .5mm);
+}
+
+.l-2 {
+  width: calc(var(--letter-width) * 2 - var(--spacing-small));
+}
+
+.l-5 {
+  width: calc(var(--letter-width) * 6 - .5mm)
+}
+
+.l-8 {
+  width: calc(var(--letter-width) * 8 - 3mm)
+}
+
+.l-85 {
+  width: calc(var(--letter-width) * 7 - var(--letter-gap) - .5mm)
+}
+
+.user .l-9 {
+  text-align: end;
+}
+
+.l-9 {
+  width: calc(var(--letter-width) * 9 + var(--spacing-small) + 1.5mm)
+}
+
+.l-20 {
+  width: calc(var(--letter-width) * 17 - 3.5mm)
+}
+
+.l-24 {
+  width: calc(var(--letter-width) * 19 - var(--spacing-medium) - 1.5mm)
+}
